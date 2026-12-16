@@ -1,0 +1,14 @@
+2026-12-16 15:55:33 [INFO] === Memulai Sistem Monitoring Webcam IoT -> Google Drive ===
+2026-12-16 15:55:33 [INFO] Interval pengambilan gambar: setiap 300 detik
+2026-12-16 15:55:33 [INFO] Membuka browser untuk autentikasi OAuth pertama kali...
+2026-12-16 15:56:03 [INFO] Token tersimpan di: C:\Users\aditd\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\iot-webcam-gdrive\credentials\token.json
+2026-12-16 15:56:06 [INFO] Folder baru dibuat di Google Drive: 'IoT_Webcam_Captures' (ID: 1yd0ObYW9UtydLEmYE8_hnUxVD3ovXMYa)
+2026-12-16 15:56:06 [INFO] --- Siklus Pengambilan #1 ---
+2026-12-16 15:56:13 [INFO] Gambar berhasil diambil dan disimpan: C:\Users\aditd\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\iot-webcam-gdrive\captures\iot_cam_20261216_155613.jpg
+2026-12-16 15:56:16 [INFO] Sukses upload ke Google Drive -> Nama: iot_cam_20261216_155613.jpg | ID: 1PK0ajdzSZLIgD7e4LbRwLfKlI7hanIAW
+2026-12-16 15:56:17 [INFO] Menunggu 289.3 detik hingga pengambilan berikutnya... (Tekan Ctrl+C untuk berhenti)
+2026-12-16 16:01:06 [INFO] --- Siklus Pengambilan #2 ---
+2026-12-16 16:01:15 [INFO] Gambar berhasil diambil dan disimpan: C:\Users\aditd\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\iot-webcam-gdrive\captures\iot_cam_20261216_160115.jpg
+2026-12-16 16:01:19 [INFO] Sukses upload ke Google Drive -> Nama: iot_cam_20261216_160115.jpg | ID: 1qUGwzT1PG_7Fao_cYJw41lGMPR4BaoSH
+2026-12-16 16:01:19 [INFO] Menunggu 286.7 detik hingga pengambilan berikutnya... (Tekan Ctrl+C untuk berhenti)
+2026-12-16 16:02:00 [INFO] Program dihentikan oleh pengguna (Ctrl+C).
